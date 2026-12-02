@@ -52,7 +52,6 @@
 
 ## 💬 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shasank-gavini-b14610246)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=react&logoColor=61DAFB)](https://gavinishasank.github.io/Portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GaviniShasank)
 
 📧 **Email:** [shasankgavini16@gmail.com](mailto:shasankgavini16@gmail.com)
